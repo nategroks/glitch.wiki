@@ -16,19 +16,19 @@ glitch fixes that.
 
 It gives you the essentials:
 
-Distro, kernel, CPU, memory
+* Distro, kernel, CPU, memory
 
-A few carefully chosen extras
+* A few carefully chosen extras
 
-A banner that makes your terminal screenshot look like you occasionally go outside
+* A banner that makes your terminal screenshot look like you occasionally go outside
 
 # It’s made for people who like:
 
-Clean dotfiles
+* Clean dotfiles
 
-Predictable output
+* Predictable output
 
-Software they can actually read
+* Software they can actually read
 
 If you want to change what it prints, you don’t open a labyrinth of config files. You open the C source, make the change, recompile, and you’re officially “that person who actually knows what their tools are doing.”
 
@@ -36,11 +36,11 @@ If you want to change what it prints, you don’t open a labyrinth of config fil
 
 Because it refuses to be dramatic.
 
-Written in C
+* Written in C
 
-Tiny codebase
+* Tiny codebase
 
-Minimal syscalls
+* Minimal syscalls
 
 No ten-layer abstraction stack
 
@@ -52,13 +52,13 @@ Less work, fewer moving parts, fewer things to break. It treats CPU cycles and m
 
 glitch keeps the rules simple:
 
-If it bloats, it goes.
+* If it bloats, it goes.
 
-If it needs a manual longer than a page, rethink it.
+* If it needs a manual longer than a page, rethink it.
 
-If you can’t explain the code to a slightly grumpy C programmer in one sitting, simplify it.
+* If you can’t explain the code to a slightly grumpy C programmer in one sitting, simplify it.
 
-No framework. No theme engine pretending to be a utility. Just a small, direct tool that tries very hard not to waste your time.
+* No framework. No theme engine pretending to be a utility. Just a small, direct tool that tries very hard not to waste your time.
 
 You want loud, overcomplicated, and slow? There are plenty of options.
 You want something you can understand in an evening and bend to your will with a few lines of C, that’s glitch.
@@ -69,13 +69,13 @@ Now for the fun part: the “encrypted vaporwave fetch app” angle.
 
 Under the hood, glitch isn’t just slapping ASCII art on your screen; it’s churning through data and reshaping it into high-variance visual noise. That makes it surprisingly handy if you live in the world of:
 
-SSH-heavy workflows
+* SSH-heavy workflows
 
-CTF challenges
+* CTF challenges
 
-Pen-testing labs
+* Pen-testing labs
 
-General “let’s poke this system and see what breaks” security research
+* General “let’s poke this system and see what breaks” security research
 
 Here’s how it fits that world without pretending to be OpenSSL:
 
