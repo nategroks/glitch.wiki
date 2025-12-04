@@ -1,6 +1,6 @@
 glitch is what happens when a system info tool puts on a clean shirt and stops trying to impress anybody.
 
-What is this thing?
+# What is this thing?
 
 glitch is a tiny C program that prints a short, sharp snapshot of your system along with a vaporwave banner that looks like it wandered in from a 1980s future that never happened.
 
@@ -8,7 +8,7 @@ No plugin ecosystem. No 40-command “getting started” guide. You run it, it t
 
 It’s written with the same attitude as suckless tools: keep it small, keep it understandable, and if a feature can’t justify its existence in one sentence, it probably doesn’t belong here.
 
-Why is it helpful?
+# Why is it helpful?
 
 You know that moment when you log into a box and think, “What did I just ssh into?”
 
@@ -22,7 +22,7 @@ A few carefully chosen extras
 
 A banner that makes your terminal screenshot look like you occasionally go outside
 
-It’s made for people who like:
+# It’s made for people who like:
 
 Clean dotfiles
 
@@ -32,7 +32,7 @@ Software they can actually read
 
 If you want to change what it prints, you don’t open a labyrinth of config files. You open the C source, make the change, recompile, and you’re officially “that person who actually knows what their tools are doing.”
 
-Why is it fast?
+# Why is it fast?
 
 Because it refuses to be dramatic.
 
@@ -48,7 +48,7 @@ glitch doesn’t spawn 12 subprocesses to ask your machine how it feels today. I
 
 Less work, fewer moving parts, fewer things to break. It treats CPU cycles and memory like they cost actual money.
 
-How does it fit the suckless mindset?
+# How does it fit the suckless mindset?
 
 glitch keeps the rules simple:
 
@@ -63,7 +63,7 @@ No framework. No theme engine pretending to be a utility. Just a small, direct t
 You want loud, overcomplicated, and slow? There are plenty of options.
 You want something you can understand in an evening and bend to your will with a few lines of C, that’s glitch.
 
-Security, entropy, and the “encrypted vaporwave” bit
+# Security, entropy, and the “encrypted vaporwave” bit
 
 Now for the fun part: the “encrypted vaporwave fetch app” angle.
 
